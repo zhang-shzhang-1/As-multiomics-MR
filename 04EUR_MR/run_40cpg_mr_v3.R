@@ -5,7 +5,7 @@ suppressPackageStartupMessages({
 })
 options(warn = 1)
 
-BASE_DIR <- "/data2/projects/bioinfo/shzhang/As/04EUR_mr/05_40cpg_mr"
+BASE_DIR <- "/data2/projects/bioinfo/shzhang/As/04EUR_MR"
 GODMC_DIR <- "/data2/projects/bioinfo/yjiang/database/mqtl.ng2021.min.GoDMC"
 EPIC_DIR  <- "/data2/projects/bioinfo/yjiang/database/mqtl.gb2023.EUR_EPIC"
 GBMI_RAW  <- "/data2/projects/bioinfo/shzhang/COLOCMR/eur_validation/strategy1b/tmp_data/Asthma_Bothsex_eur_inv_var_meta_GBMI_052021_nbbkgt1.txt.gz"

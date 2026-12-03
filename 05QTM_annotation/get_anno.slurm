@@ -4,7 +4,7 @@
 #SBATCH --nodes=1
 #SBATCH --ntasks=1
 #SBATCH --mem=30G
-#SBATCH --output=/data2/projects/bioinfo/shzhang/As/04EUR_mr/05_40cpg_mr/logs/anno.out
+#SBATCH --output=/data2/projects/bioinfo/shzhang/As/05QTM_annotation/logs/anno.out
 
 /home/yjiang/miniconda3/envs/R/bin/Rscript --vanilla - << 'R_EOF'
 suppressPackageStartupMessages({
@@ -17,7 +17,7 @@ suppressPackageStartupMessages({
   library(IlluminaHumanMethylationEPICanno.ilm10b4.hg19)
 })
 
-BASE_DIR <- "/data2/projects/bioinfo/shzhang/As/04EUR_mr/05_40cpg_mr"
+BASE_DIR <- "/data2/projects/bioinfo/shzhang/As/05QTM_annotation"
 res <- fread(file.path(BASE_DIR, "03_mr_res/ULTIMATE_37_cross_population_table.tsv"), data.table=FALSE)
 target_cpgs <- res$CpG
 

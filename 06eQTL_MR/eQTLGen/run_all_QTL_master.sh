@@ -4,9 +4,9 @@
 #SBATCH --nodes=1
 #SBATCH --ntasks=1
 #SBATCH --mem=60G
-#SBATCH --output=/data2/projects/bioinfo/shzhang/As/05eQTL/logs/QTL_master.out
+#SBATCH --output=/data2/projects/bioinfo/shzhang/As/06eQTL_MR/logs/QTL_master.out
 
-BASE="/data2/projects/bioinfo/shzhang/As/05eQTL"
+BASE="/data2/projects/bioinfo/shzhang/As/06eQTL_MR"
 TMP_DIR="$BASE/tmp_dir"
 GBMI="/data2/projects/bioinfo/shzhang/COLOCMR/eur_validation/strategy1b/tmp_data/Asthma_Bothsex_eur_inv_var_meta_GBMI_052021_nbbkgt1.txt.gz"
 PLINK="/data2/projects/bioinfo/rche/software/plink1.9/plink"
@@ -36,7 +36,7 @@ done
 echo "开始 取交集 -> LD -> MR..."
 /home/yjiang/miniconda3/envs/R/bin/Rscript --vanilla - << 'R_EOF'
 suppressMessages({ library(data.table); library(TwoSampleMR) })
-BASE <- "/data2/projects/bioinfo/shzhang/As/05eQTL"
+BASE <- "/data2/projects/bioinfo/shzhang/As/06eQTL_MR"
 TMP_DIR <- file.path(BASE, "tmp_dir")
 AF_DIR <- "/data2/projects/bioinfo/yjiang/database/1000G_phase3_b38_lifted"
 PLINK <- "/data2/projects/bioinfo/rche/software/plink1.9/plink"

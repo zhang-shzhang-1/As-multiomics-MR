@@ -4,13 +4,13 @@
 #SBATCH --nodes=1
 #SBATCH --ntasks=1
 #SBATCH --mem=20G
-#SBATCH --output=/data2/projects/bioinfo/shzhang/As/04EUR_mr/05_40cpg_mr/logs/match_qtm.out
+#SBATCH --output=/data2/projects/bioinfo/shzhang/As/05QTM_annotation/logs/match_qtm.out
 
 /home/yjiang/miniconda3/envs/R/bin/Rscript --vanilla - << 'R_EOF'
 suppressPackageStartupMessages({ library(data.table) })
 options(warn = 1)
 
-BASE_DIR <- "/data2/projects/bioinfo/shzhang/As/04EUR_mr/05_40cpg_mr"
+BASE_DIR <- "/data2/projects/bioinfo/shzhang/As/05QTM_annotation"
 ANNO_FILE <- file.path(BASE_DIR, "03_mr_res/ULTIMATE_37_annotated.tsv")
 
 ## 1. 读取 37 个黄金位点及其官方注释基因

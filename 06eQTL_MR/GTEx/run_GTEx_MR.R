@@ -3,7 +3,7 @@ suppressPackageStartupMessages({
   library(TwoSampleMR)
 })
 
-base_dir   <- "/data2/projects/bioinfo/shzhang/As/05eQTL/GTEx"
+base_dir   <- "/data2/projects/bioinfo/shzhang/As/06eQTL_MR/GTEx"
 gtex_dir   <- "/data2/projects/bioinfo/yjiang/database/eqtl.gtex_v8/singleTissue.cis_QTL/GTEx_Analysis_v8_eQTL"
 gwas_file  <- "/data2/projects/bioinfo/shzhang/COLOCMR/eur_validation/strategy1b/tmp_data/Asthma_Bothsex_eur_inv_var_meta_GBMI_052021_nbbkgt1.txt.gz"
 plink_bin  <- "/data2/projects/bioinfo/rche/software/plink1.9/plink"

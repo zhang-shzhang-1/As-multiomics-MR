@@ -1,6 +1,6 @@
 suppressPackageStartupMessages(library(data.table))
 
-base_dir  <- "/data2/projects/bioinfo/shzhang/As/05eQTL/GTEx"
+base_dir  <- "/data2/projects/bioinfo/shzhang/As/06eQTL_MR/GTEx"
 cache_dir <- file.path(base_dir, "tmp_5genes", "gbmi_by_chr")
 gwas_file <- "/data2/projects/bioinfo/shzhang/COLOCMR/eur_validation/strategy1b/tmp_data/Asthma_Bothsex_eur_inv_var_meta_GBMI_052021_nbbkgt1.txt.gz"
 genes     <- c("IL6R", "FCER1G", "GSDMB", "STX1B", "AHI1")

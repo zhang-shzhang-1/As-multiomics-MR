@@ -4,13 +4,13 @@
 #SBATCH --nodes=1
 #SBATCH --ntasks=1
 #SBATCH --mem=20G
-#SBATCH --output=/data2/projects/bioinfo/shzhang/As/04EUR_mr/05_40cpg_mr/logs/run_24col.out
+#SBATCH --output=/data2/projects/bioinfo/shzhang/As/04EUR_MR/logs/run_24col.out
 
 /home/yjiang/miniconda3/envs/R/bin/Rscript --vanilla - << 'R_EOF'
 suppressPackageStartupMessages({ library(TwoSampleMR); library(data.table); library(dplyr) })
 options(warn = 1)
 
-BASE_DIR <- "/data2/projects/bioinfo/shzhang/As/04EUR_mr/05_40cpg_mr"
+BASE_DIR <- "/data2/projects/bioinfo/shzhang/As/04EUR_MR"
 
 ## 直接读取之前已经跑好的暴露和结局中间文件！不扫原始库
 e_all <- fread(file.path(BASE_DIR, "01_data/mqtl_raw.tsv"), data.table=FALSE)
