@@ -5,10 +5,10 @@
 #SBATCH -n 12
 #SBATCH --mem=16G
 #SBATCH -t 02:00:00
-#SBATCH -o /data2/projects/bioinfo/shzhang/As/06Locuszm/locuszoom_%j.out
-#SBATCH -e /data2/projects/bioinfo/shzhang/As/06Locuszm/locuszoom_%j.err
+#SBATCH -o /data2/projects/bioinfo/shzhang/As/07LocusZoom/locuszoom_%j.out
+#SBATCH -e /data2/projects/bioinfo/shzhang/As/07LocusZoom/locuszoom_%j.err
 
-cd /data2/projects/bioinfo/shzhang/As/06Locuszm
+cd /data2/projects/bioinfo/shzhang/As/07LocusZoom
 RBIN="/home/yjiang/miniconda3/envs/R/bin/Rscript"
 
 $RBIN --vanilla step1_extract_rawP.R && \
